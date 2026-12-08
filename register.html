@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets | Wave & Wire Festival</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function validateTicketForm(event) {
+            event.preventDefault();
+            const passType = document.querySelector('input[name="ticketType"]:checked');
+            if (!passType) {
+                alert("Please select a ticket option before proceeding.");
+                return;
+            }
+            if (passType.value === "student") {
+                const matric = document.getElementById("matricInput").value;
+                if(matric.trim() === "") {
+                    alert("UMT Students must enter a Matriculation Number.");
+                    return;
+                }
+                alert("Success! Your free Student Pass is registered.");
+            } else {
+                alert("Proceeding to secure checkout for your " + passType.value + " ticket.");
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Reuse Navigation Here -->
+    
+    <h1 style="text-align: center; margin-top: 40px;">Tickets</h1>
+
+    <form onsubmit="validateTicketForm(event)">
+        <section class="ticket-grid">
+            
+            <!-- Left Card: UMT Student (Free) -->
+            <div class="ticket-card">
+                <h2>UMT Student Pass</h2>
+                <p>Access to all Tech Showcases and General Standing for Music events. Requires valid UMT ID.</p>
+                
+                <div class="ticket-option">
+                    <label><input type="radio" name="ticketType" value="student"> Student Pass</label>
+                    <strong>FREE</strong>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <label for="matricInput" style="font-size: 0.9em; color: #666;">Enter UMT Matriculation Number:</label><br>
+                    <input type="text" id="matricInput" name="matricNo" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc;">
+                </div>
+
+                <button type="submit" class="btn-black">Register Free Pass</button>
+            </div>
+
+            <!-- Right Card: General & VIP (Paid) -->
+            <div class="ticket-card">
+                <h2>General & VIP Passes</h2>
+                <p>Full festival access for the public, plus exclusive backstage tech tours for VIP holders.</p>
+                
+                <div class="ticket-option">
+                    <label><input type="radio" name="ticketType" value="general"> General Admission</label>
+                    <strong>RM 50.00</strong>
+                </div>
+                <div class="ticket-option">
+                    <label><input type="radio" name="ticketType" value="vip"> VIP Backstage & Tech Pass</label>
+                    <strong>RM 150.00</strong>
+                </div>
+
+                <button type="submit" class="btn-black">Buy Ticket</button>
+            </div>
+
+        </section>
+    </form>
+
+</body>
+</html>

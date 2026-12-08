@@ -1,0 +1,171 @@
+/* =========================================
+   WAVE & WIRE FESTIVAL - MAIN STYLES
+========================================= */
+:root {
+    --tortuga-teal: #1bc7d4;
+    --tortuga-teal-dark: #009ca6;
+    --tortuga-navy: #005580;
+    --tortuga-red: #ff3333;
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: var(--text-dark);
+}
+
+/* --- TORTUGA NAVIGATION --- */
+nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+    color: var(--tortuga-navy);
+    font-size: 1.8em;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+nav .menu-links a {
+    color: var(--tortuga-navy);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+nav .nav-buttons .btn-updates {
+    background-color: var(--tortuga-navy);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- TORTUGA HERO SECTION --- */
+.hero {
+    background: linear-gradient(135deg, var(--tortuga-teal), var(--tortuga-teal-dark));
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 5em;
+    font-weight: 900;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero .ribbon {
+    background-color: var(--tortuga-red);
+    display: inline-block;
+    padding: 5px 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: -10px;
+    transform: rotate(-2deg);
+}
+
+.hero p {
+    font-size: 1.2em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+/* --- TORTUGA INFO & SPONSOR GRIDS --- */
+.section-title {
+    text-align: center;
+    color: var(--tortuga-navy);
+    font-size: 2.5em;
+    margin: 40px 0 20px;
+    text-transform: uppercase;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--tortuga-navy);
+    font-size: 1.5em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* --- SÓNAR FESTIVAL TICKET CARDS --- */
+.ticket-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.ticket-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    padding: 30px;
+    text-align: left;
+}
+
+.ticket-card h2 {
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.ticket-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.btn-black {
+    background-color: #111;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    width: 100%;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.btn-black:hover {
+    background-color: #333;
+}
